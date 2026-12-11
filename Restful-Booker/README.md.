@@ -1,0 +1,55 @@
+# Restful Booker API Testing
+
+## Project Overview
+
+Restful Booker is a RESTful API designed for managing hotel bookings. It provides functionality for creating, retrieving, fully and partially updating, and deleting booking records, as well as user authentication.
+
+This project focuses on manual API testing of the Restful Booker service using Postman.
+
+The purpose of testing is to verify the functionality of the main API endpoints, validate HTTP responses, check data consistency, and identify potential defects based on the available API documentation.
+
+This project is developed for educational purposes as part of a Junior QA portfolio.
+
+## Testing Scope
+
+The project covers the following API functionality:
+
+- Authentication and token creation.
+- Retrieving all booking IDs.
+- Retrieving booking details by ID.
+- Creating a booking.
+- Fully updating a booking (PUT).
+- Partially updating a booking (PATCH).
+- Deleting a booking.
+- Verifying authentication requirements for booking modification and deletion.
+- Validating HTTP responses and data consistency.
+
+## Testing Approach
+
+- **Testing Type:** Manual Functional API Testing.
+- **Testing Level:** System Testing (API Level).
+- **Testing Method:** Black-box Testing.
+- **Test Design Techniques:** Positive and Negative Testing.
+- **Testing Execution:** Manual.
+
+## Tools
+
+- **Postman** — API request execution and response validation.
+- **Microsoft Excel** — test case documentation.
+- **GitHub** — project documentation and version control.
+
+## Test Documentation
+
+- Test Plan
+- Test Cases
+- Test Execution Report
+- Postman Collection
+- Postman Environment Example
+
+## API Documentation
+
+[Restful Booker API Documentation](https://restful-booker.herokuapp.com/apidoc/index.html)
+
+## Project Purpose
+
+This project is part of a Junior QA portfolio and demonstrates practical skills in manual API testing, test documentation, and working with Postman.
